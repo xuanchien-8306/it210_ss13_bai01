@@ -1,0 +1,13 @@
+package com.ss13_bai01;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Ss13Bai01Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Ss13Bai01Application.class, args);
+    }
+
+}
